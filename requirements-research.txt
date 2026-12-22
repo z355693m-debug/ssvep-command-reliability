@@ -1,0 +1,7 @@
+# Dependency inventory; historical experiment versions are not established.
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+catboost
